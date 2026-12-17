@@ -1,7 +1,7 @@
+"""Tests unitarios del proyecto."""
 import unittest
 import transform
 
-"""Tests unitarios del proyecto."""
 
 class TestStringMethods(unittest.TestCase):
     """Pruebas de la clase StringMethods"""
